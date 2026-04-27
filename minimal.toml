@@ -1,0 +1,19 @@
+[upstream]
+repo = "https://github.com/gominimal/pkgs.git"
+branch = "main"
+locked_commit = "9edb52f7377701b88db188fba55f1df30be11eb3"
+
+[harness]
+use = "rp2040"
+build_packages = ["base", "git"]
+
+[tasks.claude]
+packages = ["claude-code"]
+interactive = true
+exec = "claude --dangerously-skip-permissions"
+
+[tasks.shell]
+packages = ["claude-code"]
+interactive = true
+patch.dir."/dev" = "read-write"
+exec = "bash --noprofile -l"
