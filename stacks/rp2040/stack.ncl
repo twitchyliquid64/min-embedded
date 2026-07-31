@@ -1,5 +1,5 @@
-let { harness, .. } = import "minimal.ncl" in
-harness {
+let { stack, .. } = import "minimal.ncl" in
+stack {
   name = "rp2040",
 
   build_packages = ["toolchain", "rust-arm-embedded", "gcc-arm-none-eabi", "pkgconf", "picotool"],

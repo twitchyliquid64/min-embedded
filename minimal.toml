@@ -1,9 +1,9 @@
 [upstream]
 repo = "https://github.com/gominimal/pkgs.git"
 branch = "main"
-locked_commit = "9edb52f7377701b88db188fba55f1df30be11eb3"
+locked_commit = "be740bf2db8308ed428b431bb2df2eacb87edb0c"
 
-[harness]
+[stack]
 use = "rp2040"
 build_packages = ["base", "git"]
 

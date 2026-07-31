@@ -25,7 +25,7 @@ use = "rp2040"
 ```
 
 
-## Flashing from within minimal
+## Flashing from within a `mip run` task
 
 For tools like `picotool` to successfully detect and flash your MCU, two things need to be true
 
